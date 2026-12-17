@@ -11,7 +11,7 @@ dependencies = [
     "json-api-doc==0.15.0",
     "boto3>=1.43.123,<2",
     "pytz==2026.6",
-    "datadog_lambda==8.130.0",
+    "datadog_lambda==8.131.0",
     "certifi>=2026.10.23",
 ]
 
